@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phòng khám Y học cổ truyền - BS Vũ Lại Thành Công</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{font-family:'Inter',sans-serif;margin:0;background:#f5f7f9;color:#333}
+header{background:linear-gradient(135deg,#2e7d32,#66bb6a);color:white;padding:70px 20px;text-align:center}
+header h1{margin:0;font-size:40px}
+header p{font-size:18px;margin-top:10px}
+.btn{background:white;color:#2e7d32;border:none;padding:14px 26px;border-radius:30px;font-weight:600;cursor:pointer;margin-top:20px}
+nav{background:white;box-shadow:0 2px 10px rgba(0,0,0,0.1);padding:15px;text-align:center;position:sticky;top:0}
+nav a{margin:0 15px;text-decoration:none;color:#2e7d32;font-weight:600}
+section{padding:60px 20px;max-width:1100px;margin:auto}
+.title{text-align:center;margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:white;border-radius:14px;padding:25px;box-shadow:0 5px 18px rgba(0,0,0,0.08)}
+.card img{width:100%;border-radius:10px}
+.doctor{display:grid;grid-template-columns:260px 1fr;gap:30px;align-items:center}
+.doctor img{width:100%;border-radius:14px}
+form{display:grid;gap:15px;max-width:500px;margin:auto}
+input,textarea{padding:12px;border-radius:8px;border:1px solid #ccc;font-size:14px}
+button.submit{background:#2e7d32;color:white;border:none;padding:14px;border-radius:8px;font-size:16px;cursor:pointer}
+.contact-box{text-align:center}
+.footer{background:#2e7d32;color:white;text-align:center;padding:25px;margin-top:40px}
+@media(max-width:800px){
+.doctor{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Phòng Khám Y Học Cổ Truyền</h1>
+<p>Bác sĩ Vũ Lại Thành Công – Khám và điều trị bằng phương pháp Y học cổ truyền</p>
+<button class="btn" onclick="document.getElementById('datlich').scrollIntoView({behavior:'smooth'})">Đặt lịch khám</button>
+</header>
+
+<nav>
+<a href="#gioithieu">Giới thiệu</a>
+<a href="#dichvu">Dịch vụ</a>
+<a href="#kienthuc">Kiến thức</a>
+<a href="#datlich">Đặt lịch khám</a>
+<a href="#lienhe">Liên hệ</a>
+</nav>
+
+<section id="gioithieu">
+<div class="title"><h2>Thông tin bác sĩ</h2></div>
+<div class="doctor">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2" alt="doctor">
+<div>
+<h3>BS. Vũ Lại Thành Công</h3>
+<p>Chuyên khám và điều trị bệnh bằng phương pháp Y học cổ truyền kết hợp y học hiện đại. Tận tâm chăm sóc sức khỏe cho cộng đồng.</p>
+<p><b>Điện thoại:</b> 0393.375.573</p>
+<p><b>Địa chỉ phòng khám:</b> SN 114, đường Trần Hưng Đạo, phường Bỉm Sơn, tỉnh Thanh Hóa</p>
+</div>
+</div>
+</section>
+
+<section id="dichvu">
+<div class="title"><h2>Dịch vụ điều trị</h2></div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1597764690523-15bea4c581c9">
+<h3>Châm cứu</h3>
+<p>Điều trị đau nhức xương khớp, thần kinh tọa, thoái hóa cột sống.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db">
+<h3>Bấm huyệt</h3>
+<p>Phục hồi chức năng và giảm đau theo phương pháp Đông y.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580281657521-2f8b1f8c8c5f">
+<h3>Kê đơn thuốc Đông y</h3>
+<p>Điều trị bệnh mạn tính, tăng cường sức khỏe.</p>
+</div>
+</div>
+</section>
+
+<section id="kienthuc">
+<div class="title"><h2>Kiến thức y học cổ truyền</h2></div>
+<div class="grid">
+<div class="card">Phương pháp dưỡng sinh giúp tăng cường sức khỏe</div>
+<div class="card">Cách phòng bệnh theo Đông y</div>
+<div class="card">Các bài thuốc dân gian thường dùng</div>
+</div>
+</section>
+
+<section id="datlich">
+<div class="title"><h2>Đặt lịch khám</h2></div>
+<form onsubmit="sendBooking(event)">
+<input type="text" id="name" placeholder="Họ và tên" required>
+<input type="tel" id="phone" placeholder="Số điện thoại" required>
+<input type="date" id="date" required>
+<textarea id="note" placeholder="Triệu chứng hoặc nội dung cần tư vấn"></textarea>
+<button class="submit">Gửi yêu cầu đặt lịch</button>
+</form>
+</section>
+
+<section id="lienhe">
+<div class="title"><h2>Liên hệ phòng khám</h2></div>
+<div class="card contact-box">
+<p><b>Bác sĩ:</b> Vũ Lại Thành Công</p>
+<p><b>SĐT:</b> 0393.375.573</p>
+<p><b>Địa chỉ:</b> SN 114, đường Trần Hưng Đạo, phường Bỉm Sơn, tỉnh Thanh Hóa</p>
+<p>Bệnh nhân có thể gọi điện hoặc đặt lịch trực tiếp trên website.</p>
+</div>
+</section>
+
+<div class="footer">
+<p>© 2026 Phòng khám Y học cổ truyền - BS Vũ Lại Thành Công</p>
+</div>
+
+<script>
+function sendBooking(e){
+ e.preventDefault();
+ let name=document.getElementById('name').value;
+ let phone=document.getElementById('phone').value;
+ let date=document.getElementById('date').value;
+ let note=document.getElementById('note').value;
+
+ let message=`Đặt lịch khám%0A%0AHọ tên: ${name}%0ASĐT: ${phone}%0ANgày khám: ${date}%0ATriệu chứng: ${note}`;
+
+ window.open(`https://zalo.me/0393375573?text=${message}`);
+}
+</script>
+
+</body>
+</html>
